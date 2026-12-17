@@ -221,6 +221,7 @@
      {
       "@type": "Offer",
       "name": "Rénovation des 2 phares sur place à Épinay-sur-Seine",
+      "description": "Prix pour la plupart des phares. Phares déjà retouchés ou à vernis d'usine très dur : prix plus élevé, annoncé avant de commencer.",
       "price": "40",
       "priceCurrency": "EUR",
       "itemOffered": {
@@ -230,7 +231,8 @@
      },
      {
       "@type": "Offer",
-      "name": "Rénovation des 2 phares à domicile (~13 km)",
+      "name": "Rénovation des 2 phares à domicile (~10 km)",
+      "description": "Prix pour la plupart des phares. Phares déjà retouchés ou à vernis d'usine très dur : prix plus élevé, annoncé avant de commencer.",
       "price": "50",
       "priceCurrency": "EUR",
       "itemOffered": {
@@ -275,6 +277,14 @@
     },
     {
      "@type": "Question",
+     "name": "Le prix est-il le même pour tous les phares ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pour la plupart des phares, oui : 40 € sur place ou 50 € avec déplacement (environ 10 km autour d'Épinay). Les phares déjà retouchés (kit de rénovation, vernis, ponçage…) et ceux qui ont un vernis d'usine très dur demandent plus de travail, donc ils coûtent plus cher. Dans ce cas, le prix vous est annoncé avant de commencer, et rien n'est fait sans votre accord. Vous pouvez aussi envoyer une photo sur WhatsApp pour un premier avis avant le rendez-vous."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Faut-il une prise électrique pour une rénovation à domicile ?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -301,7 +311,7 @@
         <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center gap-1.5">
                 <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 shrink-0"></span>
-                <span class="font-medium"><strong>93800 Épinay-sur-Seine</strong> • <span class="text-emerald-400 font-bold">40 €</span> sur place / <span class="text-emerald-400 font-bold">50 €</span> déplacement (~13 km)</span>
+                <span class="font-medium"><strong>93800 Épinay-sur-Seine</strong> • <span class="text-emerald-400 font-bold">40 €</span> sur place / <span class="text-emerald-400 font-bold">50 €</span> déplacement (~10 km)</span>
             </div>
             <div class="hidden sm:flex items-center gap-4 text-slate-300 text-xs">
                 <a href="https://maps.google.com/maps?cid=5739652155126483175" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">
@@ -533,7 +543,7 @@
                                 <span>📍 40 € — Sur place à Épinay (93)</span>
                                 <i class="fa-solid fa-check text-xs"></i>
                             </button>
-                            <button type="button" onclick="setFunnelChoice('formula', '50€ avec déplacement (~13 km)', this)" class="funnel-formula-btn w-full text-left px-3.5 py-3 rounded-xl border border-slate-700 bg-slate-900 text-slate-200 font-bold text-xs sm:text-sm transition flex items-center justify-between">
+                            <button type="button" onclick="setFunnelChoice('formula', '50€ avec déplacement (~10 km)', this)" class="funnel-formula-btn w-full text-left px-3.5 py-3 rounded-xl border border-slate-700 bg-slate-900 text-slate-200 font-bold text-xs sm:text-sm transition flex items-center justify-between">
                                 <span>🚗 50 € — Avec déplacement</span>
                                 <i class="fa-solid fa-check text-xs opacity-30"></i>
                             </button>
@@ -861,7 +871,7 @@ Je peux vous envoyer une photo de mes phares.</div>
                             <span class="font-display font-extrabold text-5xl text-slate-900">40 €</span>
                             <div class="text-xs text-slate-500">
                                 <span class="block text-slate-900 font-bold">Rénovation complète + Céramique</span>
-                                <span>Tarif fixe</span>
+                                <span>Pour la plupart des phares*</span>
                             </div>
                         </div>
 
@@ -889,7 +899,7 @@ Je peux vous envoyer une photo de mes phares.</div>
                     <div>
                         <div class="flex items-center justify-between gap-2 mb-3">
                             <span class="px-3 py-1 rounded-full bg-white/10 text-emerald-300 font-bold text-xs">
-                                🚗 Déplacement (~13 km autour d'Épinay)
+                                🚗 Déplacement (~10 km autour d'Épinay)
                             </span>
                             <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-[11px] font-bold">À domicile / travail</span>
                         </div>
@@ -897,14 +907,14 @@ Je peux vous envoyer une photo de mes phares.</div>
                             Je me déplace vers vous
                         </h3>
                         <p class="text-slate-300 text-xs sm:text-sm mb-5">
-                            Intervention directement sur votre lieu de stationnement (secteur proche en Île-de-France ~13 km).
+                            Intervention directement sur votre lieu de stationnement (secteur proche en Île-de-France ~10 km).
                         </p>
 
                         <div class="flex items-baseline gap-3 mb-5 pb-5 border-b border-slate-800">
                             <span class="font-display font-extrabold text-5xl text-emerald-400">50 €</span>
                             <div class="text-xs text-slate-300">
                                 <span class="block text-white font-bold">Rénovation complète + Déplacement</span>
-                                <span>Tout compris</span>
+                                <span>Pour la plupart des phares*</span>
                             </div>
                         </div>
 
@@ -927,6 +937,12 @@ Je peux vous envoyer une photo de mes phares.</div>
                     </div>
                 </div>
 
+            </div>
+            <div class="mt-5 max-w-3xl mx-auto bg-amber-50 border border-amber-200 rounded-2xl p-4 sm:p-5 flex items-start gap-3 text-left">
+                <i class="fa-solid fa-circle-info text-amber-500 text-base mt-1 shrink-0"></i>
+                <p class="text-amber-900 text-xs sm:text-sm leading-relaxed">
+                    <strong>* Prix valable pour la plupart des phares.</strong> Les phares déjà retouchés (kit de rénovation, vernis, ponçage…) et ceux qui ont un vernis d'usine très dur demandent plus de travail, donc ils coûtent plus cher. Dans ce cas, je vous annonce le prix <strong>avant de commencer</strong>, et je ne commence qu'avec votre accord.
+                </p>
             </div>
             <p class="text-center text-[11px] text-slate-500 mt-5">
                 TVA non applicable, art. 293 B du CGI.
@@ -1142,7 +1158,7 @@ Je peux vous envoyer une photo de mes phares.</div>
             <div class="max-w-3xl mb-8">
                 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold mb-2">
                     <i class="fa-solid fa-location-dot"></i>
-                    <span>SECTEUR : ÉPINAY-SUR-SEINE (93800) &amp; ENVIRONS (~13 KM)</span>
+                    <span>SECTEUR : ÉPINAY-SUR-SEINE (93800) &amp; ENVIRONS (~10 KM)</span>
                 </div>
                 <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 tracking-tight mb-2">
                     Touchez votre ville pour réserver sur WhatsApp
@@ -1196,6 +1212,10 @@ Je peux vous envoyer une photo de mes phares.</div>
                     <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mt-3">Comptez environ 1 h à 1 h 30 pour les deux phares, selon leur état.</p>
                 </details>
                 <details class="bg-slate-50 border border-slate-200 rounded-2xl p-4 sm:p-5">
+                    <summary class="cursor-pointer font-display font-bold text-sm sm:text-base text-slate-900">Le prix est-il le même pour tous les phares ?</summary>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mt-3">Pour la plupart des phares, oui : 40 € sur place ou 50 € avec déplacement (environ 10 km autour d'Épinay). Les phares déjà retouchés (kit de rénovation, vernis, ponçage…) et ceux qui ont un vernis d'usine très dur demandent plus de travail, donc ils coûtent plus cher. Dans ce cas, le prix vous est annoncé avant de commencer, et rien n'est fait sans votre accord. Vous pouvez aussi envoyer une photo sur WhatsApp pour un premier avis avant le rendez-vous.</p>
+                </details>
+                <details class="bg-slate-50 border border-slate-200 rounded-2xl p-4 sm:p-5">
                     <summary class="cursor-pointer font-display font-bold text-sm sm:text-base text-slate-900">Faut-il une prise électrique pour une rénovation à domicile ?</summary>
                     <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mt-3">Non. Pour la rénovation des phares, tout le matériel fonctionne 100 % sur batterie : pas besoin de prise électrique chez vous, il suffit d'un endroit où garer la voiture.</p>
                 </details>
@@ -1218,7 +1238,7 @@ Je peux vous envoyer une photo de mes phares.</div>
                 Prêt à redonner à vos phares leur transparence d'origine ?
             </h2>
             <p class="text-slate-300 text-xs sm:text-base max-w-2xl mx-auto">
-                40 € sur place à Épinay-sur-Seine (93800) ou 50 € avec déplacement (~13 km). Ponçage, polissage compound et protection céramique inclus.
+                40 € sur place à Épinay-sur-Seine (93800) ou 50 € avec déplacement (~10 km). Ponçage, polissage compound et protection céramique inclus.
             </p>
             <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
                 <a href="https://wa.me/33618374498?text=Bonjour%2C%20je%20souhaite%20prendre%20rendez-vous%20pour%20r%C3%A9nover%20mes%20phares." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto py-4 px-7 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-white font-display font-extrabold text-sm sm:text-base shadow-glow-green transition flex items-center justify-center gap-2.5">
@@ -1243,7 +1263,7 @@ Je peux vous envoyer une photo de mes phares.</div>
                     </div>
                     <div>
                         <p class="font-display font-bold text-white text-sm">Rénovation des Phares — @des.phares.perfec</p>
-                        <p>51 rue Saint-Marc, 93800 Épinay-sur-Seine • Déplacement ~13 km</p>
+                        <p>51 rue Saint-Marc, 93800 Épinay-sur-Seine • Déplacement ~10 km</p>
                         <p>Sur rendez-vous : le week-end, et en semaine selon disponibilités</p>
                     </div>
                 </div>
@@ -1256,7 +1276,7 @@ Je peux vous envoyer une photo de mes phares.</div>
             </div>
             <div class="pt-4 border-t border-slate-900 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-[11px] text-slate-500">
                 <span>Micro-entreprise • TVA non applicable, art. 293 B du CGI.</span>
-                <span>Tarifs : 40 € sur place (Épinay-sur-Seine 93800) / 50 € avec déplacement (~13 km).</span>
+                <span>Tarifs : 40 € sur place (Épinay-sur-Seine 93800) / 50 € avec déplacement (~10 km).</span>
             </div>
         </div>
     </footer>
